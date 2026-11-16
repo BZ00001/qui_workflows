@@ -1,0 +1,35 @@
+{
+  "_slug": "upload-limit-tier3-ratio-2",
+  "name": "Upload Limit: Tier 3 Ratio > 2 and seeders < 4",
+  "trackerPattern": "*",
+  "trackerDomains": null,
+  "conditions": {
+    "schemaVersion": "1",
+    "speedLimits": {
+      "enabled": true,
+      "uploadKiB": 2048,
+      "condition": {
+        "operator": "AND",
+        "conditions": [
+          {
+            "field": "TAGS",
+            "operator": "EQUAL",
+            "value": "Tier3"
+          },
+          {
+            "field": "RATIO",
+            "operator": "GREATER_THAN",
+            "value": "2"
+          },
+          {
+            "field": "NUM_COMPLETE",
+            "operator": "LESS_THAN",
+            "value": "4"
+          }
+        ]
+      }
+    }
+  },
+  "intervalSeconds": 1800,
+  "sortOrder": 11
+}

@@ -40,6 +40,6 @@
       }
     }
   },
-  "intervalSeconds": 86400,
-  "sortOrder": 11
+  "intervalSeconds": 7200,
+  "sortOrder": 10
 }

@@ -45,6 +45,6 @@
       }
     }
   },
-  "intervalSeconds": 3600,
-  "sortOrder": 10
+  "intervalSeconds": 1800,
+  "sortOrder": 9
 }
